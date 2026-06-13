@@ -1,0 +1,80 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:#e50914;
+padding:20px;
+text-align:center;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+.movies{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.movie-card{
+background:#222;
+padding:15px;
+border-radius:15px;
+width:250px;
+text-align:center;
+}
+
+.movie-card img{
+width:100%;
+border-radius:10px;
+}
+
+.movie-card h2{
+margin:10px 0;
+}
+
+.movie-card p{
+margin-bottom:10px;
+}
+
+button{
+background:#e50914;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.booking-box{
+background:#222;
+width:400px;
+max-width:95%;
+margin:40px auto;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+.booking-box p{
+margin:15px 0;
+}
+
+.booking-box select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}

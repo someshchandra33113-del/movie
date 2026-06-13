@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Ticket Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🎬 MovieHub</h1>
+</header>
+
+<div class="container">
+
+<div class="movies">
+
+<div class="movie-card">
+<img src="https://via.placeholder.com/220x300" alt="">
+<h2>Avengers</h2>
+<p>Ticket Price: ₹250</p>
+<button onclick="bookMovie('Avengers',250)">Book Now</button>
+</div>
+
+<div class="movie-card">
+<img src="https://via.placeholder.com/220x300" alt="">
+<h2>Interstellar</h2>
+<p>Ticket Price: ₹300</p>
+<button onclick="bookMovie('Interstellar',300)">Book Now</button>
+</div>
+
+</div>
+
+<div class="booking-box">
+
+<h2>Booking Details</h2>
+
+<p id="selectedMovie">No movie selected</p>
+
+<p id="ticketPrice">Ticket Price: ₹0</p>
+
+<label>Select Seats</label>
+
+<select id="seats">
+<option value="1">1 Seat</option>
+<option value="2">2 Seats</option>
+<option value="3">3 Seats</option>
+<option value="4">4 Seats</option>
+<option value="5">5 Seats</option>
+</select>
+
+<p id="totalPrice">Total Amount: ₹0</p>
+
+<button onclick="confirmBooking()">
+Confirm Booking
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
